@@ -1,0 +1,88 @@
+[[Montre]]
+arch = "aarch64"
+git-tree-sha1 = "1893138a538d42d93d4e8bb6a132768f89053c8f"
+os = "macos"
+
+    [[Montre.download]]
+    sha256 = "23f81335b2002df5edbc7c05273c38fab2026246717de1ed9d8da3600c457147"
+    url = "https://github.com/JuliaBinaryWrappers/Montre_jll.jl/releases/download/Montre-v0.6.0+0/Montre.v0.6.0.aarch64-apple-darwin.tar.gz"
+[[Montre]]
+arch = "aarch64"
+git-tree-sha1 = "89dd8d68306a2f41e65577988e3b81890cbe5827"
+libc = "glibc"
+os = "linux"
+
+    [[Montre.download]]
+    sha256 = "ce2ef0fd9229f01c16594c90631b060392680d956fe5826d16daa38385edbf3e"
+    url = "https://github.com/JuliaBinaryWrappers/Montre_jll.jl/releases/download/Montre-v0.6.0+0/Montre.v0.6.0.aarch64-linux-gnu.tar.gz"
+[[Montre]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "4037e1993217e660e92e96d47703ed890100bdee"
+libc = "glibc"
+os = "linux"
+
+    [[Montre.download]]
+    sha256 = "905a276b2a8173a63026ae85e325f0c119d473c50d17f39dc6601e13c49c1d16"
+    url = "https://github.com/JuliaBinaryWrappers/Montre_jll.jl/releases/download/Montre-v0.6.0+0/Montre.v0.6.0.armv6l-linux-gnueabihf.tar.gz"
+[[Montre]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "17195422078b249795f18a84025668ea1b8ab23c"
+libc = "glibc"
+os = "linux"
+
+    [[Montre.download]]
+    sha256 = "60a283a37841ba1e9375af9349001bc4ffc47cbd6df17f9b1df9c5aedf59cc76"
+    url = "https://github.com/JuliaBinaryWrappers/Montre_jll.jl/releases/download/Montre-v0.6.0+0/Montre.v0.6.0.armv7l-linux-gnueabihf.tar.gz"
+[[Montre]]
+arch = "i686"
+git-tree-sha1 = "0c69cedbef43e40491b62bb905b4b9572c8d7a28"
+libc = "glibc"
+os = "linux"
+
+    [[Montre.download]]
+    sha256 = "c6beba1bbe68513e651fe0a5002ee6a3b5a298d26c06911299e7baac46b04071"
+    url = "https://github.com/JuliaBinaryWrappers/Montre_jll.jl/releases/download/Montre-v0.6.0+0/Montre.v0.6.0.i686-linux-gnu.tar.gz"
+[[Montre]]
+arch = "powerpc64le"
+git-tree-sha1 = "165668b27c2914d08728fd0ca56fb0d46a0d67e3"
+libc = "glibc"
+os = "linux"
+
+    [[Montre.download]]
+    sha256 = "f80eccd5c49d8ee01d12fb99b8c07f6c5763370b8fe8de2f62b5821fc1b790cf"
+    url = "https://github.com/JuliaBinaryWrappers/Montre_jll.jl/releases/download/Montre-v0.6.0+0/Montre.v0.6.0.powerpc64le-linux-gnu.tar.gz"
+[[Montre]]
+arch = "x86_64"
+git-tree-sha1 = "9a8429a0e72bb89ad46d767c1570b46e9797cc81"
+os = "macos"
+
+    [[Montre.download]]
+    sha256 = "96cd005aae8d0a4b6bfb13aac8bdef0052802fc28b4ce2ee25a8f574d77ca8ae"
+    url = "https://github.com/JuliaBinaryWrappers/Montre_jll.jl/releases/download/Montre-v0.6.0+0/Montre.v0.6.0.x86_64-apple-darwin.tar.gz"
+[[Montre]]
+arch = "x86_64"
+git-tree-sha1 = "250712140ae55e8eb6b8a9b8042b424bad81fdea"
+libc = "glibc"
+os = "linux"
+
+    [[Montre.download]]
+    sha256 = "c39f4ea13d4551e4f705b9bf1bbe08a7f767b552fca95ebbfaa5ee1e036a8a91"
+    url = "https://github.com/JuliaBinaryWrappers/Montre_jll.jl/releases/download/Montre-v0.6.0+0/Montre.v0.6.0.x86_64-linux-gnu.tar.gz"
+[[Montre]]
+arch = "x86_64"
+git-tree-sha1 = "79bd70728ee34cfdd4fc7f4cd6ac92f2045996ef"
+os = "freebsd"
+
+    [[Montre.download]]
+    sha256 = "b0c50c94cbd629ebc451371515a81f5b77e66cdc7713a60e5220b44723c0a49d"
+    url = "https://github.com/JuliaBinaryWrappers/Montre_jll.jl/releases/download/Montre-v0.6.0+0/Montre.v0.6.0.x86_64-unknown-freebsd.tar.gz"
+[[Montre]]
+arch = "x86_64"
+git-tree-sha1 = "deaf916c188755357f8f6938ec1ba460055b6b59"
+os = "windows"
+
+    [[Montre.download]]
+    sha256 = "108b8581d7acd75aa8992299f3286909b2f11f941ef61480eb215bdaafc19261"
+    url = "https://github.com/JuliaBinaryWrappers/Montre_jll.jl/releases/download/Montre-v0.6.0+0/Montre.v0.6.0.x86_64-w64-mingw32.tar.gz"
